@@ -1,4 +1,16 @@
-## Hi there 👋
+# Bryan Monterroso
+
+## 🚀 Developer
+
+- HTML
+- CSS
+- JavaScript
+- Java
+
+## 📚 Actualmente aprendiendo
+- Git
+- GitHub
+- Java moderno## Hi there 👋
 
 <!--
 **BsMonterroso/Bsmonterroso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
