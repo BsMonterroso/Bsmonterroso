@@ -2,15 +2,14 @@
 
 ## 🚀 Developer
 
-- HTML
-- CSS
-- JavaScript
-- Java
+> Soy Bryan Monterroso
+> Desarrollador web y creador de contenido digital.
+> Apasionado por la tecnología, el código y la innovación.
+  
+  [✔] HTML     [✔] CSS       [✔] JavaScript
+  [✔] React    [✔] Python   
+  [✔] SQL      [✔] Git    
 
-## 📚 Actualmente aprendiendo
-- Git
-- GitHub
-- Java moderno## Hi there 👋
 
 <!--
 **BsMonterroso/Bsmonterroso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
